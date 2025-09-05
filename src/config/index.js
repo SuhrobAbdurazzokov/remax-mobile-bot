@@ -7,7 +7,7 @@ export default {
     adminId: process.env.ADMIN_ID,
     DB: {
         port: process.env.PG_PORT,
-        pass: process.env.PG_PASS,
+        pass: String(process.env.PG_PASS),
         host: process.env.PG_HOST,
         user: process.env.PG_USER,
         name: process.env.DB_NAME,
